@@ -1,0 +1,1040 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>WorkStandard · Recruitment + Work Ethic Training</title>
+    <!-- Modern fonts: Inter & Clash Display -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap" rel="stylesheet">
+    <link href="https://api.fontshare.com/v2/css?f[]=clash-display@200,300,400,500,600,700&display=swap" rel="stylesheet">
+    <!-- Font Awesome 6 -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        :root {
+            --primary: #0F2B3D; /* deep blue-green - trust/stability */
+            --primary-light: #1E4A6A;
+            --secondary: #D94A3D; /* bold red-orange - energy/action */
+            --secondary-dark: #B83A2E;
+            --accent: #F4C542; /* warm gold - excellence/value */
+            --black: #1A1E24;
+            --dark-gray: #2A2F36;
+            --medium-gray: #6B7280;
+            --light-gray: #F0F2F5;
+            --off-white: #F9FAFB;
+            --white: #FFFFFF;
+            --success: #10B981;
+            --warning: #F59E0B;
+            --shadow: 0 20px 40px -15px rgba(0,0,0,0.2);
+            --shadow-lg: 0 30px 60px -15px rgba(0,0,0,0.25);
+            --shadow-sm: 0 4px 6px -2px rgba(0,0,0,0.05);
+            --border: rgba(0,0,0,0.08);
+        }
+
+        body {
+            font-family: 'Inter', sans-serif;
+            background-color: var(--white);
+            color: var(--black);
+            line-height: 1.5;
+        }
+
+        h1, h2, h3, h4, .display {
+            font-family: 'Clash Display', sans-serif;
+            font-weight: 700;
+            letter-spacing: -0.02em;
+        }
+
+        .container {
+            max-width: 1280px;
+            margin: 0 auto;
+            padding: 0 2rem;
+        }
+
+        /* Buttons */
+        .btn {
+            display: inline-block;
+            padding: 0.9rem 2rem;
+            background: var(--primary);
+            color: var(--white);
+            font-weight: 600;
+            text-decoration: none;
+            border: 2px solid var(--primary);
+            transition: all 0.3s ease;
+            font-size: 1rem;
+            cursor: pointer;
+            border-radius: 6px;
+        }
+
+        .btn:hover {
+            background: transparent;
+            color: var(--primary);
+        }
+
+        .btn-secondary {
+            background: var(--secondary);
+            border-color: var(--secondary);
+            color: var(--white);
+        }
+
+        .btn-secondary:hover {
+            background: transparent;
+            color: var(--secondary);
+        }
+
+        .btn-accent {
+            background: var(--accent);
+            border-color: var(--accent);
+            color: var(--primary);
+        }
+
+        .btn-accent:hover {
+            background: transparent;
+            color: var(--accent);
+        }
+
+        .btn-large {
+            padding: 1.2rem 3rem;
+            font-size: 1.2rem;
+        }
+
+        .btn-outline-light {
+            background: transparent;
+            border: 2px solid var(--white);
+            color: var(--white);
+        }
+
+        .btn-outline-light:hover {
+            background: var(--white);
+            color: var(--primary);
+        }
+
+        /* Sections */
+        .section {
+            padding: 6rem 0;
+        }
+
+        .section-title {
+            font-size: 3.2rem;
+            line-height: 1.2;
+            margin-bottom: 1.5rem;
+        }
+
+        .section-subhead {
+            font-size: 1.2rem;
+            color: var(--medium-gray);
+            max-width: 700px;
+            margin-bottom: 3rem;
+        }
+
+        /* Navbar */
+        .navbar {
+            position: fixed;
+            top: 0;
+            width: 100%;
+            background: rgba(255,255,255,0.95);
+            backdrop-filter: blur(10px);
+            border-bottom: 1px solid var(--border);
+            z-index: 100;
+            padding: 1.2rem 0;
+        }
+
+        .nav-container {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        .logo {
+            font-family: 'Clash Display', sans-serif;
+            font-size: 2rem;
+            font-weight: 700;
+            text-decoration: none;
+            color: var(--primary);
+        }
+
+        .logo span {
+            color: var(--secondary);
+        }
+
+        .nav-links {
+            display: flex;
+            gap: 2.5rem;
+            align-items: center;
+        }
+
+        .nav-links a {
+            text-decoration: none;
+            color: var(--black);
+            font-weight: 500;
+        }
+
+        /* Hero */
+        .hero {
+            min-height: 90vh;
+            display: flex;
+            align-items: center;
+            background: linear-gradient(135deg, var(--primary) 0%, var(--primary-light) 100%);
+            color: var(--white);
+            padding-top: 80px;
+            position: relative;
+            overflow: hidden;
+        }
+
+        .hero::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            right: 0;
+            bottom: 0;
+            background: url('https://images.unsplash.com/photo-1521737711867-e3b97375f902?ixlib=rb-4.0.3&auto=format&fit=crop&w=2000&q=80');
+            background-size: cover;
+            opacity: 0.1;
+            z-index: 0;
+        }
+
+        .hero .container {
+            position: relative;
+            z-index: 1;
+        }
+
+        .hero-grid {
+            display: grid;
+            grid-template-columns: 1.2fr 0.8fr;
+            gap: 4rem;
+            align-items: center;
+        }
+
+        .hero-badge {
+            display: inline-block;
+            background: var(--accent);
+            color: var(--primary);
+            padding: 0.3rem 1rem;
+            border-radius: 30px;
+            font-size: 0.8rem;
+            font-weight: 700;
+            margin-bottom: 2rem;
+        }
+
+        .hero-title {
+            font-size: 4rem;
+            line-height: 1.1;
+            margin-bottom: 1.5rem;
+        }
+
+        .hero-title .accent-text {
+            color: var(--accent);
+        }
+
+        .hero-quote {
+            font-size: 1.3rem;
+            font-style: italic;
+            margin: 2rem 0;
+            opacity: 0.9;
+            border-left: 4px solid var(--accent);
+            padding-left: 1.5rem;
+        }
+
+        .hero-stats {
+            display: flex;
+            gap: 3rem;
+            margin: 2rem 0;
+        }
+
+        .stat-item {
+            text-align: center;
+        }
+
+        .stat-number {
+            font-size: 2.5rem;
+            font-weight: 800;
+            font-family: 'Clash Display', sans-serif;
+            color: var(--accent);
+        }
+
+        .stat-label {
+            font-size: 0.9rem;
+            opacity: 0.8;
+        }
+
+        .hero-image {
+            background: rgba(255,255,255,0.1);
+            backdrop-filter: blur(10px);
+            border-radius: 20px;
+            height: 500px;
+            position: relative;
+            overflow: hidden;
+            border: 1px solid rgba(255,255,255,0.2);
+            box-shadow: var(--shadow-lg);
+        }
+
+        .hero-image img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            opacity: 0.7;
+        }
+
+        .image-overlay {
+            position: absolute;
+            bottom: 0;
+            left: 0;
+            right: 0;
+            background: linear-gradient(to top, rgba(15,43,61,0.95), transparent);
+            padding: 2rem;
+        }
+
+        .overlay-feature {
+            display: flex;
+            align-items: center;
+            gap: 1rem;
+            margin-bottom: 0.8rem;
+        }
+
+        /* The Gap */
+        .gap {
+            background: var(--light-gray);
+        }
+
+        .gap-grid {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 4rem;
+            align-items: center;
+        }
+
+        .gap-problem {
+            background: var(--white);
+            padding: 2rem;
+            border-radius: 16px;
+            box-shadow: var(--shadow-sm);
+            border-left: 4px solid var(--secondary);
+        }
+
+        .gap-solution {
+            background: var(--primary);
+            color: var(--white);
+            padding: 2rem;
+            border-radius: 16px;
+            box-shadow: var(--shadow);
+            border-left: 4px solid var(--accent);
+        }
+
+        .gap-title {
+            font-size: 1.8rem;
+            margin-bottom: 1rem;
+        }
+
+        /* Work Ethic Standards */
+        .standards {
+            background: var(--white);
+        }
+
+        .standards-grid {
+            display: grid;
+            grid-template-columns: repeat(4, 1fr);
+            gap: 2rem;
+            margin-top: 3rem;
+        }
+
+        .standard-card {
+            background: var(--white);
+            border: 1px solid var(--light-gray);
+            border-radius: 16px;
+            padding: 2rem;
+            transition: all 0.3s;
+            text-align: center;
+        }
+
+        .standard-card:hover {
+            transform: translateY(-10px);
+            box-shadow: var(--shadow);
+            border-color: var(--secondary);
+        }
+
+        .standard-icon {
+            font-size: 3rem;
+            color: var(--secondary);
+            margin-bottom: 1.5rem;
+        }
+
+        .standard-title {
+            font-size: 1.5rem;
+            margin-bottom: 1rem;
+        }
+
+        .standard-desc {
+            color: var(--medium-gray);
+        }
+
+        /* Training Journey */
+        .journey {
+            background: var(--primary);
+            color: var(--white);
+        }
+
+        .journey .section-title,
+        .journey .section-subhead {
+            color: var(--white);
+        }
+
+        .journey .section-subhead {
+            color: rgba(255,255,255,0.7);
+        }
+
+        .journey-timeline {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 2rem;
+            margin-top: 4rem;
+            position: relative;
+        }
+
+        .journey-step {
+            background: rgba(255,255,255,0.1);
+            backdrop-filter: blur(10px);
+            padding: 2.5rem;
+            border-radius: 16px;
+            border: 1px solid rgba(255,255,255,0.2);
+            position: relative;
+        }
+
+        .step-number {
+            font-size: 4rem;
+            font-weight: 800;
+            color: var(--accent);
+            opacity: 0.3;
+            position: absolute;
+            top: 1rem;
+            right: 1.5rem;
+        }
+
+        .step-title {
+            font-size: 1.8rem;
+            margin-bottom: 1rem;
+            position: relative;
+        }
+
+        .step-features {
+            list-style: none;
+            margin-top: 1.5rem;
+        }
+
+        .step-features li {
+            display: flex;
+            align-items: center;
+            gap: 0.8rem;
+            margin-bottom: 0.8rem;
+        }
+
+        .step-features i {
+            color: var(--accent);
+        }
+
+        /* Industries */
+        .industries {
+            background: var(--light-gray);
+        }
+
+        .industry-tags {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: center;
+            gap: 1rem;
+            margin: 3rem 0;
+        }
+
+        .industry-tag {
+            background: var(--white);
+            padding: 1rem 2rem;
+            border-radius: 50px;
+            font-weight: 600;
+            box-shadow: var(--shadow-sm);
+            border: 1px solid transparent;
+            transition: all 0.3s;
+        }
+
+        .industry-tag:hover {
+            border-color: var(--secondary);
+            transform: scale(1.05);
+        }
+
+        /* For Companies */
+        .companies {
+            background: var(--white);
+        }
+
+        .companies-grid {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 4rem;
+            align-items: center;
+        }
+
+        .benefits-list {
+            list-style: none;
+            margin: 2rem 0;
+        }
+
+        .benefits-list li {
+            display: flex;
+            align-items: center;
+            gap: 1rem;
+            margin-bottom: 1.5rem;
+            font-size: 1.1rem;
+        }
+
+        .benefits-list i {
+            color: var(--success);
+            font-size: 1.3rem;
+        }
+
+        .stats-mini {
+            display: flex;
+            gap: 2rem;
+            margin-top: 2rem;
+        }
+
+        .stat-mini-item {
+            text-align: center;
+        }
+
+        .stat-mini-number {
+            font-size: 2rem;
+            font-weight: 800;
+            color: var(--secondary);
+        }
+
+        /* For Job Seekers */
+        .seekers {
+            background: var(--secondary);
+            color: var(--white);
+        }
+
+        .seekers .section-title,
+        .seekers .section-subhead {
+            color: var(--white);
+        }
+
+        .seekers .section-subhead {
+            color: rgba(255,255,255,0.8);
+        }
+
+        .seekers-grid {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 2rem;
+            margin-top: 3rem;
+        }
+
+        .seeker-card {
+            background: rgba(255,255,255,0.1);
+            backdrop-filter: blur(10px);
+            padding: 2rem;
+            border-radius: 16px;
+            border: 1px solid rgba(255,255,255,0.2);
+        }
+
+        .seeker-icon {
+            font-size: 2.5rem;
+            margin-bottom: 1.5rem;
+        }
+
+        .seeker-title {
+            font-size: 1.5rem;
+            margin-bottom: 1rem;
+        }
+
+        /* Certification */
+        .certification {
+            background: var(--white);
+            text-align: center;
+        }
+
+        .cert-badge {
+            display: inline-block;
+            background: var(--accent);
+            color: var(--primary);
+            padding: 0.3rem 1rem;
+            border-radius: 30px;
+            font-size: 0.8rem;
+            font-weight: 700;
+            margin-bottom: 1rem;
+        }
+
+        .cert-image {
+            max-width: 400px;
+            margin: 3rem auto;
+            padding: 2rem;
+            background: var(--light-gray);
+            border-radius: 16px;
+            border: 2px dashed var(--primary);
+        }
+
+        .cert-image i {
+            font-size: 5rem;
+            color: var(--primary);
+            margin-bottom: 1rem;
+        }
+
+        /* CTA */
+        .cta {
+            background: var(--primary);
+            color: var(--white);
+            text-align: center;
+        }
+
+        .cta h2 {
+            font-size: 3rem;
+            margin-bottom: 1.5rem;
+        }
+
+        .cta-buttons {
+            display: flex;
+            gap: 1rem;
+            justify-content: center;
+            margin-top: 2rem;
+        }
+
+        /* Footer */
+        footer {
+            background: var(--black);
+            color: var(--white);
+            padding: 4rem 0 2rem;
+        }
+
+        .footer-grid {
+            display: grid;
+            grid-template-columns: 2fr 1fr 1fr 1fr;
+            gap: 3rem;
+            margin-bottom: 3rem;
+        }
+
+        .footer-logo {
+            font-family: 'Clash Display', sans-serif;
+            font-size: 2rem;
+            font-weight: 700;
+            margin-bottom: 1rem;
+            color: var(--white);
+        }
+
+        .footer-logo span {
+            color: var(--secondary);
+        }
+
+        .footer-links a {
+            display: block;
+            color: rgba(255,255,255,0.7);
+            text-decoration: none;
+            margin-bottom: 0.8rem;
+        }
+
+        .footer-links h4 {
+            margin-bottom: 1.5rem;
+            color: var(--white);
+        }
+
+        .footer-copyright {
+            text-align: center;
+            padding-top: 2rem;
+            border-top: 1px solid rgba(255,255,255,0.1);
+            color: rgba(255,255,255,0.5);
+        }
+
+        /* Responsive */
+        @media (max-width: 1024px) {
+            .hero-grid,
+            .gap-grid,
+            .companies-grid,
+            .standards-grid,
+            .journey-timeline,
+            .seekers-grid,
+            .footer-grid {
+                grid-template-columns: repeat(2, 1fr);
+            }
+        }
+
+        @media (max-width: 768px) {
+            .hero-grid,
+            .gap-grid,
+            .companies-grid,
+            .standards-grid,
+            .journey-timeline,
+            .seekers-grid,
+            .footer-grid {
+                grid-template-columns: 1fr;
+            }
+            
+            .hero-title {
+                font-size: 2.8rem;
+            }
+            
+            .section-title {
+                font-size: 2.5rem;
+            }
+            
+            .nav-links {
+                display: none;
+            }
+            
+            .cta-buttons {
+                flex-direction: column;
+            }
+        }
+    </style>
+</head>
+<body>
+    <nav class="navbar">
+        <div class="container nav-container">
+            <a href="#" class="logo">WORK<span>STANDARD</span></a>
+            <div class="nav-links">
+                <a href="#">For Companies</a>
+                <a href="#">For Job Seekers</a>
+                <a href="#">The Standard</a>
+                <a href="#">Success Stories</a>
+                <a href="#" class="btn">GET STARTED</a>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero -->
+    <section class="hero">
+        <div class="container hero-grid">
+            <div>
+                <div class="hero-badge">REDEFINING WORKPLACE READINESS</div>
+                <h1 class="hero-title">
+                    We don't just find you staff.<br>
+                    We <span class="accent-text">build the standard</span><br>
+                    they work by.
+                </h1>
+                <div class="hero-quote">
+                    "Skills get you hired. Character keeps you employed. We build both."
+                </div>
+                <div class="hero-stats">
+                    <div class="stat-item">
+                        <div class="stat-number">2,400+</div>
+                        <div class="stat-label">Certified Graduates</div>
+                    </div>
+                    <div class="stat-item">
+                        <div class="stat-number">87%</div>
+                        <div class="stat-label">Placement Rate</div>
+                    </div>
+                    <div class="stat-item">
+                        <div class="stat-number">120+</div>
+                        <div class="stat-label">Partner Companies</div>
+                    </div>
+                </div>
+                <div style="margin-top: 2.5rem; display: flex; gap: 1rem; flex-wrap: wrap;">
+                    <a href="#" class="btn btn-large btn-secondary">I'M HIRING</a>
+                    <a href="#" class="btn btn-large btn-outline-light">I'M SEEKING WORK</a>
+                </div>
+            </div>
+            <div class="hero-image">
+                <img src="https://images.unsplash.com/photo-1523240795612-9a054b0db644?ixlib=rb-4.0.3&auto=format&fit=crop&w=1000&q=80" alt="Trained professional at work">
+                <div class="image-overlay">
+                    <div class="overlay-feature"><i class="fa-solid fa-certificate" style="color: var(--accent);"></i> Certified Work Ready</div>
+                    <div class="overlay-feature"><i class="fa-solid fa-clock" style="color: var(--accent);"></i> 4-Week Training Standard</div>
+                    <div class="overlay-feature"><i class="fa-solid fa-handshake" style="color: var(--accent);"></i> Lifetime Placement Support</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- The Gap -->
+    <section class="section gap">
+        <div class="container gap-grid">
+            <div class="gap-problem">
+                <h3 class="gap-title">The Problem</h3>
+                <p style="font-size: 1.2rem; margin-bottom: 1.5rem;">Companies reject 7 out of 10 applicants—not for lack of skill, but lack of work ethic.</p>
+                <ul style="list-style: none;">
+                    <li style="display: flex; gap: 1rem; margin-bottom: 1rem;"><i class="fa-solid fa-circle-exclamation" style="color: var(--secondary);"></i> Tardiness and absenteeism</li>
+                    <li style="display: flex; gap: 1rem; margin-bottom: 1rem;"><i class="fa-solid fa-circle-exclamation" style="color: var(--secondary);"></i> Poor communication</li>
+                    <li style="display: flex; gap: 1rem; margin-bottom: 1rem;"><i class="fa-solid fa-circle-exclamation" style="color: var(--secondary);"></i> No accountability</li>
+                    <li style="display: flex; gap: 1rem; margin-bottom: 1rem;"><i class="fa-solid fa-circle-exclamation" style="color: var(--secondary);"></i> Unrealistic expectations</li>
+                </ul>
+            </div>
+            <div class="gap-solution">
+                <h3 class="gap-title">Our Solution</h3>
+                <p style="font-size: 1.2rem; margin-bottom: 1.5rem;">We train the person first. Skills second. Work ethic always.</p>
+                <ul style="list-style: none;">
+                    <li style="display: flex; gap: 1rem; margin-bottom: 1rem;"><i class="fa-solid fa-circle-check" style="color: var(--accent);"></i> 4-week work ethic immersion</li>
+                    <li style="display: flex; gap: 1rem; margin-bottom: 1rem;"><i class="fa-solid fa-circle-check" style="color: var(--accent);"></i> Real-world simulations</li>
+                    <li style="display: flex; gap: 1rem; margin-bottom: 1rem;"><i class="fa-solid fa-circle-check" style="color: var(--accent);"></i> Accountability training</li>
+                    <li style="display: flex; gap: 1rem; margin-bottom: 1rem;"><i class="fa-solid fa-circle-check" style="color: var(--accent);"></i> Certification only when ready</li>
+                </ul>
+            </div>
+        </div>
+    </section>
+
+    <!-- Work Ethic Standards -->
+    <section class="section standards">
+        <div class="container">
+            <h2 class="section-title">The WorkStandard™</h2>
+            <p class="section-subhead">Six pillars we embed in every candidate before they meet your company.</p>
+            
+            <div class="standards-grid">
+                <div class="standard-card">
+                    <div class="standard-icon"><i class="fa-regular fa-clock"></i></div>
+                    <h3 class="standard-title">Punctuality</h3>
+                    <p class="standard-desc">15 minutes early is on time. On time is late.</p>
+                </div>
+                <div class="standard-card">
+                    <div class="standard-icon"><i class="fa-regular fa-message"></i></div>
+                    <h3 class="standard-title">Communication</h3>
+                    <p class="standard-desc">Clear, timely, respectful. No ghosting.</p>
+                </div>
+                <div class="standard-card">
+                    <div class="standard-icon"><i class="fa-regular fa-handshake"></i></div>
+                    <h3 class="standard-title">Accountability</h3>
+                    <p class="standard-desc">Own mistakes. Deliver on promises.</p>
+                </div>
+                <div class="standard-card">
+                    <div class="standard-icon"><i class="fa-regular fa-star"></i></div>
+                    <h3 class="standard-title">Initiative</h3>
+                    <p class="standard-desc">See what needs doing. Do it without being asked.</p>
+                </div>
+                <div class="standard-card">
+                    <div class="standard-icon"><i class="fa-regular fa-face-smile"></i></div>
+                    <h3 class="standard-title">Professionalism</h3>
+                    <p class="standard-desc">Dress, speak, and act for the workplace.</p>
+                </div>
+                <div class="standard-card">
+                    <div class="standard-icon"><i class="fa-regular fa-heart"></i></div>
+                    <h3 class="standard-title">Respect</h3>
+                    <p class="standard-desc">For colleagues, clients, and company culture.</p>
+                </div>
+                <div class="standard-card">
+                    <div class="standard-icon"><i class="fa-regular fa-lightbulb"></i></div>
+                    <h3 class="standard-title">Problem-Solving</h3>
+                    <p class="standard-desc">Find solutions, not excuses.</p>
+                </div>
+                <div class="standard-card">
+                    <div class="standard-icon"><i class="fa-regular fa-calendar"></i></div>
+                    <h3 class="standard-title">Reliability</h3>
+                    <p class="standard-desc">Show up every day, ready to work.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Training Journey -->
+    <section class="section journey">
+        <div class="container">
+            <h2 class="section-title">From candidate to certified</h2>
+            <p class="section-subhead">A 4-week transformation that builds workplace excellence.</p>
+            
+            <div class="journey-timeline">
+                <div class="journey-step">
+                    <div class="step-number">1</div>
+                    <h3 class="step-title">Selection</h3>
+                    <p>Candidates are vetted for basic literacy and motivation.</p>
+                    <ul class="step-features">
+                        <li><i class="fa-solid fa-check"></i> Basic skills assessment</li>
+                        <li><i class="fa-solid fa-check"></i> Attitude interview</li>
+                        <li><i class="fa-solid fa-check"></i> Commitment pledge</li>
+                    </ul>
+                </div>
+                <div class="journey-step">
+                    <div class="step-number">2</div>
+                    <h3 class="step-title">Immersion</h3>
+                    <p>4 weeks of intensive work ethic and soft skills training.</p>
+                    <ul class="step-features">
+                        <li><i class="fa-solid fa-check"></i> Daily punctuality tracking</li>
+                        <li><i class="fa-solid fa-check"></i> Communication workshops</li>
+                        <li><i class="fa-solid fa-check"></i> Real-work simulations</li>
+                        <li><i class="fa-solid fa-check"></i> Accountability exercises</li>
+                    </ul>
+                </div>
+                <div class="journey-step">
+                    <div class="step-number">3</div>
+                    <h3 class="step-title">Certification</h3>
+                    <p>Only those who meet the standard are certified.</p>
+                    <ul class="step-features">
+                        <li><i class="fa-solid fa-check"></i> Final assessment</li>
+                        <li><i class="fa-solid fa-check"></i> WorkStandard™ Certificate</li>
+                        <li><i class="fa-solid fa-check"></i> Placement matching</li>
+                        <li><i class="fa-solid fa-check"></i> Ongoing support</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Industries We Serve -->
+    <section class="section industries">
+        <div class="container">
+            <h2 class="section-title">Ready for any industry</h2>
+            <p class="section-subhead">Our graduates are placed across Kenya's fastest-growing sectors.</p>
+            
+            <div class="industry-tags">
+                <span class="industry-tag">Hospitality</span>
+                <span class="industry-tag">Retail</span>
+                <span class="industry-tag">Office Admin</span>
+                <span class="industry-tag">Customer Service</span>
+                <span class="industry-tag">Sales</span>
+                <span class="industry-tag">Logistics</span>
+                <span class="industry-tag">Healthcare</span>
+                <span class="industry-tag">Construction</span>
+                <span class="industry-tag">Manufacturing</span>
+                <span class="industry-tag">Digital Marketing</span>
+                <span class="industry-tag">Finance</span>
+                <span class="industry-tag">Education</span>
+            </div>
+        </div>
+    </section>
+
+    <!-- For Companies -->
+    <section class="section companies">
+        <div class="container companies-grid">
+            <div>
+                <h2 class="section-title">For companies: Stop hiring. Start onboarding.</h2>
+                <p style="color: var(--medium-gray); margin-bottom: 2rem;">When you hire from WorkStandard, you're not getting a resume. You're getting a professional ready to contribute from day one.</p>
+                
+                <ul class="benefits-list">
+                    <li><i class="fa-solid fa-circle-check"></i> <strong>Zero work ethic guesswork</strong> – We've already trained it</li>
+                    <li><i class="fa-solid fa-circle-check"></i> <strong>87% retention after 6 months</strong> – vs. 52% industry average</li>
+                    <li><i class="fa-solid fa-circle-check"></i> <strong>Reduced training time</strong> – They arrive ready</li>
+                    <li><i class="fa-solid fa-circle-check"></i> <strong>Candidates matched to your culture</strong> – Not just skills</li>
+                    <li><i class="fa-solid fa-circle-check"></i> <strong>Replacement guarantee</strong> – If it's not a fit, we try again</li>
+                </ul>
+                
+                <div class="stats-mini">
+                    <div class="stat-mini-item">
+                        <div class="stat-mini-number">3.2x</div>
+                        <div>faster onboarding</div>
+                    </div>
+                    <div class="stat-mini-item">
+                        <div class="stat-mini-number">64%</div>
+                        <div>lower turnover</div>
+                    </div>
+                </div>
+                
+                <a href="#" class="btn btn-large btn-secondary" style="margin-top: 2rem;">PARTNER WITH US</a>
+            </div>
+            <div style="background: var(--light-gray); padding: 2rem; border-radius: 16px;">
+                <h3 style="margin-bottom: 1.5rem;">What companies say</h3>
+                <div style="font-style: italic; margin-bottom: 1.5rem;">
+                    "We've hired 12 WorkStandard graduates. They're the most reliable people on our team. The work ethic training is real."
+                </div>
+                <div style="font-weight: 700;">— James M., HR Manager, Logistics Company</div>
+            </div>
+        </div>
+    </section>
+
+    <!-- For Job Seekers -->
+    <section class="section seekers">
+        <div class="container">
+            <h2 class="section-title">For job seekers: Be the one they keep.</h2>
+            <p class="section-subhead">Technical skills get you interviews. WorkStandard gets you hired—and keeps you employed.</p>
+            
+            <div class="seekers-grid">
+                <div class="seeker-card">
+                    <div class="seeker-icon"><i class="fa-regular fa-certificate"></i></div>
+                    <h3 class="seeker-title">Get Certified</h3>
+                    <p>Earn the WorkStandard credential that employers trust.</p>
+                </div>
+                <div class="seeker-card">
+                    <div class="seeker-icon"><i class="fa-regular fa-briefcase"></i></div>
+                    <h3 class="seeker-title">Job Placement</h3>
+                    <p>Direct connections to 120+ vetted employers.</p>
+                </div>
+                <div class="seeker-card">
+                    <div class="seeker-icon"><i class="fa-regular fa-clock"></i></div>
+                    <h3 class="seeker-title">Lifetime Support</h3>
+                    <p>Career coaching, check-ins, and re-placement if needed.</p>
+                </div>
+            </div>
+            
+            <div style="text-align: center; margin-top: 3rem;">
+                <a href="#" class="btn btn-large btn-accent">APPLY FOR TRAINING</a>
+                <p style="margin-top: 1rem; opacity: 0.8;">No fees until you're placed. We invest in you first.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Certification -->
+    <section class="section certification">
+        <div class="container">
+            <div class="cert-badge">THE WORKSTANDARD™</div>
+            <h2 class="section-title">More than a certificate.<br>A reputation.</h2>
+            <p style="max-width: 700px; margin: 0 auto; color: var(--medium-gray);">When employers see the WorkStandard seal, they know: this person is punctual, professional, accountable, and ready.</p>
+            
+            <div class="cert-image">
+                <i class="fa-regular fa-circle-check"></i>
+                <h3>WorkStandard™ Certified</h3>
+                <p style="color: var(--medium-gray);">Issued to: [Graduate Name]<br>Completed: 4-Week Work Ethic Immersion</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA -->
+    <section class="section cta">
+        <div class="container">
+            <h2>Ready to build the standard?</h2>
+            <p style="max-width: 600px; margin: 0 auto; opacity: 0.9;">Whether you're hiring or seeking work, we're here to raise the bar.</p>
+            <div class="cta-buttons">
+                <a href="#" class="btn btn-large btn-secondary">I'M HIRING</a>
+                <a href="#" class="btn btn-large btn-outline-light">I'M SEEKING WORK</a>
+            </div>
+            <p style="margin-top: 2rem; opacity: 0.7;">Already 2,400+ certified professionals placed across Kenya.</p>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <div class="footer-grid">
+                <div>
+                    <div class="footer-logo">WORK<span>STANDARD</span></div>
+                    <p style="color: rgba(255,255,255,0.7);">Building workplace excellence, one professional at a time.<br>Nairobi · Mombasa · Kisumu</p>
+                </div>
+                <div class="footer-links">
+                    <h4>For Companies</h4>
+                    <a href="#">Hire Graduates</a>
+                    <a href="#">Partnerships</a>
+                    <a href="#">Success Stories</a>
+                </div>
+                <div class="footer-links">
+                    <h4>For Job Seekers</h4>
+                    <a href="#">Apply for Training</a>
+                    <a href="#">Curriculum</a>
+                    <a href="#">FAQs</a>
+                </div>
+                <div class="footer-links">
+                    <h4>Contact</h4>
+                    <a href="#">hello@workstandard.ke</a>
+                    <a href="#">+254 700 987 654</a>
+                    <a href="#">Training Centers</a>
+                </div>
+            </div>
+            <div class="footer-copyright">
+                © 2026 WorkStandard. Part of the TalantaE ecosystem.
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        document.querySelectorAll('.btn').forEach(btn => {
+            btn.addEventListener('click', (e) => {
+                if (btn.textContent.includes('HIRING')) {
+                    e.preventDefault();
+                    alert('👔 Thank you, employer! Our team will contact you within 24 hours to discuss your hiring needs.');
+                } else if (btn.textContent.includes('SEEKING') || btn.textContent.includes('APPLY')) {
+                    e.preventDefault();
+                    alert('📝 Thank you for your interest! We\'ll send you application details via SMS. The next training cohort starts in 2 weeks.');
+                } else if (btn.textContent.includes('PARTNER')) {
+                    e.preventDefault();
+                    alert('🤝 Thank you for your interest in partnering! We\'ll reach out to schedule a call.');
+                }
+            });
+        });
+    </script>
+</body>
+</html>
